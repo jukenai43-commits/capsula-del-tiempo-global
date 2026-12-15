@@ -20,6 +20,7 @@ on public.contributions for insert to anon
 with check (
  status='pending' and publication_consent=true and consent_at is not null
  and nullif(btrim(consent_version),'') is not null and reviewed_at is null
+ and private.capsule_collection_open()
  and exists(select 1 from public.editions e where e.id=contributions.edition_id
    and e.status='collecting' and now()>=e.starts_at and now()<e.closes_at)
  and ((type='photo' and photo_path is not null and private.capsule_photo_exists(photo_path))
