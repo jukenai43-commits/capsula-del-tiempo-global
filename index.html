@@ -1,13 +1,123 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#202d2b"><meta name="description" content="Un archivo colectivo de nuestro presente para quienes llegarán después."><title>Cápsula del Tiempo Global</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
-<body><div class="grain"></div><div class="topline">ARCHIVO VIVO DE LA HUMANIDAD <span>PRIMERA EDICIÓN · 2027</span></div><header><a class="brand" href="#inicio"><span class="sigil">✳</span><span>CÁPSULA DEL<br>TIEMPO GLOBAL</span></a><nav><a href="#proyecto">El proyecto</a><a href="#huella">Dejar mi huella</a><a href="#archivo">Archivo</a><button id="admin-open">Acceso privado ↗</button></nav></header>
-<main><section class="hero" id="inicio"><div class="hero-copy"><p class="eyebrow"><i></i> UN MENSAJE ATRAVESANDO EL TIEMPO</p><h1>El presente es nuestro pasado <em>para alguien más.</em></h1><p class="lead">Un lugar para guardar lo que somos ahora. Cartas, preguntas, fotografías y pequeños fragmentos de vida que alguien encontrará en el futuro.</p><div class="actions"><a class="primary" href="#huella">Dejar mi huella <b>↗</b></a><a class="subtle" href="#proyecto">Descubrir el proyecto ↓</a></div><p class="hand-note">No necesitas tener algo extraordinario que contar.</p></div>
-<div class="relic-stage" aria-label="Cápsula del tiempo antigua girando"><div class="starfield"></div><div class="halo halo-a"></div><div class="halo halo-b"></div><div class="orbit-track"><span class="orbit-dot"></span></div><div class="relic-shadow"></div><div class="capsule"><div class="cap-top"></div><div class="cap-neck"></div><div class="cap-body"><div class="glass-core"><span>2027</span><b>CTG</b><small>MEMORIA HUMANA</small></div><div class="engrave">✳ · ✧ · ✳</div></div><div class="cap-base"></div></div><span class="stage-label label-one">ARCHIVUM · MMXXVII</span><span class="stage-label label-two">UNA HUELLA EN EL TIEMPO</span><span class="spark spark-one">✦</span><span class="spark spark-two">✧</span><span class="spark spark-three">✳</span></div></section>
-<section class="metrics"><div><small>ESTADO DE LA CÁPSULA</small><strong id="edition-status">Preparando la primera edición</strong></div><div><small>PRIMERA APERTURA</small><strong>01 · 01 · 2028</strong></div><div><small>HUELLAS EN EL ARCHIVO</small><strong id="stat-total">—</strong></div><div><small>PAÍSES REPRESENTADOS</small><strong id="stat-countries">—</strong></div></section>
-<section class="manifesto" id="proyecto"><p class="eyebrow">01 / POR QUÉ EXISTIMOS</p><div class="manifesto-grid"><h2>La historia también está hecha de cosas pequeñas.</h2><div><p>Una canción que no dejamos de escuchar. Algo que nos preocupa. La forma en que se ve la calle desde nuestra ventana. Una idea que quizá mañana cambie.</p><p>Queremos conservar voces reales de este momento del mundo, sin exigir discursos perfectos ni recuerdos extraordinarios.</p></div></div><div class="steps"><article><b>01</b><h3>Escribe</h3><p>Deja una carta, responde una pregunta o comparte un fragmento de tu mundo.</p></article><article><b>02</b><h3>Deja tu identidad</h3><p>Participa de forma anónima o utiliza un seudónimo y tu país.</p></article><article><b>03</b><h3>Permanece</h3><p>Las ediciones se conservan y se abren como archivos históricos.</p></article></div></section>
-<section class="contribute" id="huella"><div class="section-inner"><p class="eyebrow">02 / TU HUELLA</p><div class="section-heading"><h2>¿Qué le contarías<br>al futuro?</h2><p>Este espacio se abrirá con la primera edición oficial.<br>La recepción comienza el 1 de enero de 2027.</p></div><div id="collection-closed" class="closed"><span>✧</span><div><h3>La cápsula está en preparación.</h3><p>Estamos preparando el inicio de este archivo colectivo. Mientras tanto, puedes conocer el proyecto y volver cuando comience la edición.</p><small>EDICIÓN 2027 · PRÓXIMAMENTE</small></div></div>
-<form id="contribution-form" class="entry-form hidden"><div class="tabs"><button type="button" class="tab active" data-type="letter">Una carta</button><button type="button" class="tab" data-type="question_response">Una respuesta</button><button type="button" class="tab" data-type="photo">Una fotografía</button></div><input type="hidden" id="contribution-type" value="letter"><label>Título (opcional)<input id="entry-title" maxlength="160" placeholder="Una nota desde este momento..."></label><div id="question-field" class="hidden"><label>Elige una pregunta<select id="question-select"></select></label></div><label id="content-label">Tu carta<textarea id="entry-content" rows="7" maxlength="12000" required placeholder="Escribe como hablas."></textarea></label><div id="photo-field" class="hidden"><label>Fotografía<input id="photo-file" type="file" accept="image/jpeg,image/png,image/webp"></label></div><div class="identity"><label><input type="radio" name="identity" value="anonymous" checked> Anónimamente</label><label><input type="radio" name="identity" value="pseudonym"> Con seudónimo</label><div id="pseudonym-fields" class="hidden"><input id="pseudonym" placeholder="Seudónimo"><input id="country" placeholder="País"></div></div><label class="consent"><input id="publication-consent" type="checkbox" required> Acepto la publicación de mi aportación en el archivo y no incluiré datos privados de otras personas.</label><button class="primary" id="submit-contribution">Enviar mi huella ↗</button><p id="contribution-message" role="status"></p></form></div></section>
-<section class="archive" id="archivo"><p class="eyebrow">03 / VOCES CONSERVADAS</p><div class="section-heading"><h2>Un mundo de historias.</h2><p>Fragmentos compartidos por personas de distintos lugares y momentos.</p></div><div class="archive-tools"><small id="archive-count">CARGANDO ARCHIVO…</small><select id="archive-filter"><option value="all">Todas las aportaciones</option><option value="letter">Cartas</option><option value="question_response">Respuestas</option><option value="photo">Fotografías</option></select></div><div id="archive-list" class="archive-grid"><p class="empty">El archivo espera sus primeras voces.</p></div></section><section class="closing"><span>✧</span><p>NO SABEMOS QUIÉN LEERÁ ESTO.</p><h2>Pero algún día,<br>alguien estará aquí.</h2><a href="#huella">Deja algo para ese momento ↑</a></section></main>
-<footer><a class="brand" href="#inicio"><span class="sigil">✳</span><span>CÁPSULA DEL<br>TIEMPO GLOBAL</span></a><span>El presente es nuestro pasado para alguien más.</span><button id="footer-admin">Administración</button><small>© 2026–2027</small></footer>
-<dialog id="admin-dialog"><button id="close-admin" class="close">×</button><div id="admin-login"><p class="eyebrow">ESPACIO PRIVADO</p><h2>Administración</h2><form id="login-form"><label>Correo<input id="admin-email" type="email" autocomplete="username" required></label><label>Contraseña<input id="admin-password" type="password" autocomplete="current-password" required></label><button class="primary">Entrar ↗</button><p id="login-message"></p></form></div><div id="admin-panel" class="hidden"><h2>Panel de control</h2><button id="logout">Cerrar sesión</button><div id="admin-stats"></div><h3>Reportes</h3><div id="reports-list"></div><h3>Aportaciones</h3><div id="admin-contributions-list"></div><h3>Preguntas</h3><select id="question-edition"></select><form id="question-form"><input id="new-question" placeholder="Nueva pregunta"><button>Añadir</button></form><div id="questions-list"></div><h3>Ediciones</h3><div id="editions-list"></div></div></dialog><div id="toast" role="status"></div>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script></body></html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#e9e3d5">
+<meta name="description" content="Deja una huella de nuestro presente para quienes llegarán después.">
+<title>Cápsula del Tiempo Global</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<div class="paper-noise" aria-hidden="true"></div>
+<header class="topbar">
+  <a class="wordmark" href="#inicio" data-view="home"><span class="wordmark-mark">CTG</span><span>CÁPSULA DEL TIEMPO<br><small>GLOBAL · ARCHIVO DEL PRESENTE</small></span></a>
+  <div class="topbar-right"><span class="edition-stamp">EDICIÓN 2027</span><button class="icon-button" id="menu-open" aria-label="Abrir menú"><span></span><span></span></button></div>
+</header>
+
+<main>
+<section class="view active home-view" id="view-home" aria-labelledby="home-title">
+  <div class="home-copy"><p class="micro-label"><span class="status-dot"></span> UN MENSAJE PARA EL FUTURO</p>
+    <h1 id="home-title">Deja aquí<br><em>tu huella.</em></h1>
+    <p class="home-subtitle">El presente es nuestro pasado para alguien más.</p>
+  </div>
+  <div class="capsule-stage" aria-label="Cápsula metálica del tiempo, inspirada en objetos de conservación de los años noventa">
+    <div class="stage-grid"></div><div class="stage-light"></div>
+    <div class="capsule-object" id="capsule-object">
+      <div class="capsule-lid"><i></i><i></i><i></i></div>
+      <div class="capsule-neck"></div>
+      <div class="capsule-body">
+        <div class="capsule-band band-top"></div><div class="capsule-band band-bottom"></div>
+        <div class="label-plate"><small>ARCHIVO DEL PRESENTE</small><strong>CTG</strong><span>2027 — 2028</span><b>NO ABRIR ANTES DE TIEMPO</b></div>
+        <div class="bolt bolt-a"></div><div class="bolt bolt-b"></div><div class="bolt bolt-c"></div><div class="bolt bolt-d"></div>
+      </div>
+      <div class="capsule-foot"></div>
+    </div>
+    <div class="capsule-shadow"></div>
+    <span class="object-note note-left">SELLADA<br>01 · 01 · 2028</span><span class="object-note note-right">SERIE Nº 001<br>MEMORIA HUMANA</span>
+    <button class="inspect-button" id="inspect-capsule" type="button" aria-label="Girar la cápsula">↻ <span>GIRAR</span></button>
+  </div>
+  <div class="home-action"><button class="primary-button" id="start-contribution">DEJAR MI HUELLA <span>↗</span></button><p id="home-status">La primera edición se está preparando.</p></div>
+  <div class="home-foot"><span>UN ARCHIVO HECHO ENTRE TODOS</span><span>LAT. 00° · LONG. 00° · TIEMPO PRESENTE</span></div>
+</section>
+
+<section class="view inner-view" id="view-contribute">
+  <div class="view-heading"><p class="micro-label">01 / TU HUELLA</p><h2>¿Qué quieres<br><em>guardar?</em></h2><p class="view-intro">Una carta, una respuesta o una imagen de tu presente.</p></div>
+  <div class="closed-panel" id="collection-closed"><span class="lock-mark">⌑</span><div><strong>La cápsula aún está cerrada.</strong><p>La recepción de la edición 2027 comenzará el 1 de enero de 2027.</p></div></div>
+  <form id="contribution-form" class="entry-form hidden">
+    <div class="type-switch" role="group" aria-label="Tipo de aportación"><button type="button" class="type-tab active" data-type="letter">Carta</button><button type="button" class="type-tab" data-type="question_response">Pregunta</button><button type="button" class="type-tab" data-type="photo">Fotografía</button></div>
+    <input type="hidden" id="contribution-type" value="letter">
+    <label id="title-wrap">Título <span>(opcional)</span><input id="entry-title" maxlength="120" placeholder="Ponle un nombre a tu recuerdo"></label>
+    <label id="question-wrap" class="hidden">Pregunta de la edición<select id="question-select"></select></label>
+    <label id="content-wrap">Tu carta<textarea id="entry-content" rows="7" maxlength="12000" required placeholder="Cuéntale al futuro cómo es estar aquí, ahora..."></textarea></label>
+    <label id="photo-wrap" class="hidden">Elige una fotografía<input id="photo-file" type="file" accept="image/jpeg,image/png,image/webp"></label>
+    <div class="identity-box"><p class="field-title">¿Cómo quieres aparecer?</p><label class="radio-line"><input type="radio" name="identity" value="anonymous" checked> Anónimamente</label><label class="radio-line"><input type="radio" name="identity" value="pseudonym"> Con seudónimo</label><div id="pseudonym-fields" class="hidden"><label>Seudónimo<input id="pseudonym" maxlength="60" placeholder="¿Cómo te llamamos?"></label><label>País<input id="country" maxlength="80" placeholder="Tu país"></label></div></div>
+    <label class="consent-line"><input type="checkbox" id="publication-consent" required><span>Autorizo la publicación de esta aportación en el archivo público, después de su revisión. No incluiré datos privados de otras personas.</span></label>
+    <button class="primary-button" id="submit-contribution" type="submit">GUARDAR EN LA CÁPSULA <span>↗</span></button><p class="form-message" id="contribution-message" role="status"></p>
+  </form>
+</section>
+
+<section class="view inner-view" id="view-archive">
+  <div class="view-heading"><p class="micro-label">02 / ARCHIVO</p><h2>Voces del<br><em>presente.</em></h2><p class="view-intro">Fragmentos de vida conservados para el futuro.</p></div>
+  <div class="archive-controls"><select id="archive-year" aria-label="Filtrar por edición"><option value="all">Todas las ediciones</option><option value="2027">2027</option></select><select id="archive-filter" aria-label="Filtrar por tipo"><option value="all">Todo</option><option value="letter">Cartas</option><option value="question_response">Respuestas</option><option value="photo">Fotografías</option></select></div>
+  <p class="archive-count" id="archive-count">0 HUELLAS</p><div class="archive-grid" id="archive-list"><p class="empty-state">El archivo espera sus primeras voces.</p></div>
+</section>
+
+<section class="view inner-view" id="view-edition">
+  <div class="view-heading"><p class="micro-label">03 / EDICIÓN ACTUAL</p><h2>Primera edición<br><em>2027.</em></h2><p class="view-intro">Un año entero convertido en memoria compartida.</p></div>
+  <div class="edition-card"><div class="edition-card-top"><span>CTG / 001</span><span>2027—2028</span></div><div class="timeline"><div><b>01 ENE 2027</b><span>Inicio de recepción</span></div><i></i><div><b>01 ENE 2028</b><span>Apertura del archivo</span></div></div><p>Las aportaciones de esta edición se conservarán como testimonio colectivo de nuestro tiempo.</p></div>
+  <h3 class="subheading">Preguntas para el presente</h3><div id="edition-questions" class="question-list"><p class="empty-state">Las preguntas aparecerán al comenzar la edición.</p></div>
+</section>
+
+<section class="view inner-view" id="view-stats">
+  <div class="view-heading"><p class="micro-label">04 / REGISTRO</p><h2>Una huella<br><em>colectiva.</em></h2><p class="view-intro">Cifras reales del archivo. Sin estimaciones.</p></div>
+  <div class="stats-grid"><article><strong id="stat-contributions">—</strong><span>HUELLAS PUBLICADAS</span></article><article><strong id="stat-countries">—</strong><span>PAÍSES REPRESENTADOS</span></article><article><strong id="stat-letters">—</strong><span>CARTAS</span></article><article><strong id="stat-photos">—</strong><span>FOTOGRAFÍAS</span></article></div>
+</section>
+
+<section class="view inner-view" id="view-about">
+  <div class="view-heading"><p class="micro-label">05 / EL PROYECTO</p><h2>Hoy también<br><em>es historia.</em></h2></div>
+  <div class="about-card"><p>Cápsula del Tiempo Global es un archivo colectivo que reúne cartas, respuestas, fotografías y pequeños fragmentos de la vida cotidiana.</p><p>No buscamos relatos perfectos. Queremos conservar voces reales de distintas partes del mundo para que otras generaciones puedan descubrir cómo vivimos, qué pensamos y qué nos importaba.</p><blockquote>El presente es nuestro pasado para alguien más.</blockquote></div>
+</section>
+
+<section class="view inner-view" id="view-calendar">
+  <div class="view-heading"><p class="micro-label">06 / CALENDARIO</p><h2>Un momento<br><em>para recordar.</em></h2><p class="view-intro">La primera edición comienza el 1 de enero de 2027.</p></div>
+  <div class="calendar-card"><span>PRIMERA EDICIÓN</span><strong>01<span>ENE</span></strong><b>2027</b><p>Inicio de recepción de huellas</p><button class="outline-button" id="download-calendar">AÑADIR A MI CALENDARIO ↓</button></div>
+</section>
+</main>
+
+<nav class="bottom-bar" aria-label="Navegación principal"><button data-view="home" class="bottom-link active" aria-label="Inicio">⌂</button><button data-view="archive" class="bottom-link" aria-label="Archivo">▤</button><button data-view="contribute" class="bottom-add" aria-label="Dejar huella">＋</button><button data-view="stats" class="bottom-link" aria-label="Estadísticas">◷</button><button id="menu-bottom" class="bottom-link" aria-label="Abrir menú">⋯</button></nav>
+
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head"><span>ÍNDICE DEL ARCHIVO</span><button id="menu-close" class="icon-button" aria-label="Cerrar menú">×</button></div>
+  <p class="drawer-caption">CÁPSULA DEL TIEMPO GLOBAL / 2027</p>
+  <nav class="drawer-nav">
+    <button data-view="home"><small>00</small> Inicio <span>↗</span></button>
+    <button data-view="contribute"><small>01</small> Dejar mi huella <span>↗</span></button>
+    <button data-view="archive"><small>02</small> Archivo histórico <span>↗</span></button>
+    <button data-view="edition"><small>03</small> Edición 2027 <span>↗</span></button>
+    <button data-view="stats"><small>04</small> Estadísticas <span>↗</span></button>
+    <button data-view="about"><small>05</small> El proyecto <span>↗</span></button>
+    <button data-view="calendar"><small>06</small> Calendario <span>↗</span></button>
+    <button id="admin-open"><small>07</small> Acceso administrativo <span>↗</span></button>
+  </nav>
+  <p class="drawer-foot">EL PRESENTE ES NUESTRO PASADO PARA ALGUIEN MÁS.</p>
+</aside>
+
+<dialog id="admin-dialog" class="admin-dialog">
+  <button class="dialog-close" id="admin-close" aria-label="Cerrar">×</button>
+  <div id="admin-login"><p class="micro-label">ACCESO RESTRINGIDO</p><h2>Administración</h2><form id="login-form"><label>Correo<input id="admin-email" type="email" autocomplete="username" required></label><label>Contraseña<input id="admin-password" type="password" autocomplete="current-password" required></label><button class="primary-button" type="submit">ENTRAR ↗</button><p id="login-message" class="form-message"></p></form></div>
+  <div id="admin-panel" class="hidden"><p class="micro-label">PANEL INTERNO</p><h2>Archivo / Control</h2><div id="admin-stats" class="admin-stats"></div><h3>Aportaciones por revisar</h3><div id="admin-contributions"></div><h3>Reportes</h3><div id="admin-reports"></div><h3>Preguntas</h3><select id="question-edition"></select><div id="admin-questions"></div><form id="new-question-form"><input id="new-question" maxlength="1000" placeholder="Escribir nueva pregunta"><button class="outline-button">AÑADIR PREGUNTA</button></form><button id="admin-logout" class="outline-button">CERRAR SESIÓN</button></div>
+</dialog>
+
+<dialog id="report-dialog" class="admin-dialog report-dialog"><button class="dialog-close" id="report-close" aria-label="Cerrar">×</button><p class="micro-label">CUIDEMOS EL ARCHIVO</p><h2>Reportar aportación</h2><form id="report-form"><input type="hidden" id="report-contribution-id"><label>Motivo<select id="report-reason"><option value="personal_data">Datos personales</option><option value="harassment">Acoso</option><option value="threats">Amenazas</option><option value="spam">Spam</option><option value="illegal_content">Contenido ilegal</option><option value="other">Otro</option></select></label><label>Detalles (opcional)<textarea id="report-details" maxlength="1500" rows="4"></textarea></label><button class="primary-button">ENVIAR REPORTE ↗</button><p id="report-message" class="form-message"></p></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<footer class="site-footer"><span>© CÁPSULA DEL TIEMPO GLOBAL</span><span>ARCHIVO COLECTIVO DEL PRESENTE</span><button id="footer-admin">ADMIN</button></footer>
+</body>
+</html>
