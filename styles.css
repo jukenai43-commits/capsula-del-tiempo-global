@@ -154,3 +154,16 @@ header.mono{display:flex;align-items:center;gap:12px}header.mono .menu-trigger{m
 .site-footer{display:none}
 @media(min-width:900px){.inner-view{padding-left:max(8vw,30px);padding-right:max(8vw,30px)}.archive-grid{grid-template-columns:repeat(2,1fr)}.stats-grid{max-width:760px}.admin-dialog{padding:36px}}
 @media(max-height:720px){.escena{min-height:560px}.titulo{margin-top:4px}.stage{margin-top:6px}.accion{gap:8px}.cta{padding:15px 20px}}
+
+/* Navegación persistente en todas las secciones */
+nav.tabs{z-index:45!important}
+.inner-view{padding-top:calc(env(safe-area-inset-top,0px) + 78px)!important;padding-bottom:calc(env(safe-area-inset-bottom,0px) + 126px)!important}
+.view-topbar{position:fixed;z-index:44;top:0;left:0;right:0;min-height:58px;padding:calc(env(safe-area-inset-top,0px) + 8px) 16px 8px;background:rgba(241,239,233,.96);backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(12,12,11,.12)}
+.back-home,.close-view{border:1.5px solid var(--tinta);background:transparent;color:var(--tinta);min-height:36px;cursor:pointer;font:700 .62rem "Space Mono",monospace}
+.back-home{border-radius:999px;padding:0 13px;display:flex;align-items:center;gap:7px}
+.back-home span{font-size:1.1rem;color:var(--senal)}
+.close-view{width:36px;border-radius:50%;font:400 1.35rem "Bricolage Grotesque",sans-serif}
+.view-brand{font:700 .57rem "Space Mono",monospace;letter-spacing:.04em;text-align:center}
+nav.tabs button.active{opacity:1;color:var(--senal)}
+nav.tabs button.active svg{stroke:var(--senal)}
+@media(max-width:380px){.view-brand{font-size:.48rem}.back-home{padding:0 9px;font-size:.56rem}}
