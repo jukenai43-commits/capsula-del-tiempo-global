@@ -1,17 +1,24 @@
 # Cápsula del Tiempo Global
 
-Sitio estático conectado a Supabase. Identidad visual human + relic + immersive.
+Archivo colectivo del presente para quienes llegarán después.
 
-## Publicar en GitHub Pages
-1. En el repositorio abre **Settings → Pages**.
-2. En Build and deployment selecciona **Deploy from a branch**.
-3. Selecciona `main` y `/ (root)`, guarda.
-4. Espera a que GitHub Pages publique el sitio.
+## Estructura
+- `index.html`: interfaz y navegación.
+- `styles.css`: identidad visual retro-analógica inspirada en objetos reales de conservación de los años noventa.
+- `app.js`: interacción, aportaciones, archivo, estadísticas, calendario y administración.
+- `config.js`: URL y clave publishable de Supabase. No contiene secretos.
 
-## Configuración
-`config.js` contiene únicamente la URL y la publishable key de Supabase. Nunca publicar una `service_role` key.
+## Publicación
+Este repositorio conserva el código. El alojamiento se conectará por separado (Vercel u otro proveedor compatible con sitios estáticos).
 
-La recepción permanece cerrada hasta que Supabase active el lanzamiento y exista una edición en estado `collecting`. La edición 2027 está en preparación.
+## Supabase
+Proyecto: `igbcfduwrqjfuatevski`.
+La recepción pública permanece desactivada hasta completar pruebas y habilitar manualmente el lanzamiento.
+Las aportaciones nuevas quedan pendientes de revisión administrativa. Las fotografías se guardan en un bucket privado y se entregan mediante enlaces firmados para el archivo aprobado.
 
-## Importante antes del lanzamiento
-Probar envío de texto, fotografías, archivo público, reportes, acceso administrador y eliminación de aportaciones. Revisar aviso de privacidad, consentimiento, moderación y protección anti-spam. No activar la recepción hasta completar estas pruebas.
+## Pruebas pendientes antes del lanzamiento
+- Envío real de carta, respuesta y fotografía.
+- Aprobación/rechazo desde el panel.
+- Lectura pública solo de aportaciones aprobadas.
+- Reportes, filtros, estadísticas y calendario.
+- Revisión de privacidad, consentimiento, anti-spam y restauración de copias.
