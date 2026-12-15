@@ -10,9 +10,9 @@ function openMenu(){$('drawer').classList.add('open');$('drawer-backdrop').class
 function closeMenu(){$('drawer').classList.remove('open');$('drawer-backdrop').classList.remove('open');$('drawer').setAttribute('aria-hidden','true')}
 document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
 document.querySelectorAll('[data-back-home]').forEach(b=>b.addEventListener('click',()=>showView('home')));
-$('menu-open').onclick=$('menu-bottom').onclick=openMenu;$('menu-close').onclick=$('drawer-backdrop').onclick=closeMenu;
+const menuOpen=$('menu-open');if(menuOpen)menuOpen.onclick=openMenu;$('menu-close').onclick=$('drawer-backdrop').onclick=closeMenu;
 $('start-contribution').onclick=()=>showView('contribute');
-$('inspect-capsule').onclick=()=>{const c=$('capsule-object');c.classList.remove('inspecting');void c.offsetWidth;c.classList.add('inspecting');setTimeout(()=>c.classList.remove('inspecting'),2900)};
+const inspectButton=$('inspect-capsule');if(inspectButton)inspectButton.onclick=()=>{const c=$('capsule-object');if(!c)return;c.classList.remove('inspecting');void c.offsetWidth;c.classList.add('inspecting');setTimeout(()=>c.classList.remove('inspecting'),2900)};
 function setType(type){currentType=type;$('contribution-type').value=type;document.querySelectorAll('.type-tab').forEach(b=>b.classList.toggle('active',b.dataset.type===type));$('title-wrap').classList.toggle('hidden',type==='photo');$('question-wrap').classList.toggle('hidden',type!=='question_response');$('content-wrap').classList.toggle('hidden',type==='photo');$('photo-wrap').classList.toggle('hidden',type!=='photo');$('entry-content').required=type!=='photo';$('photo-file').required=type==='photo';$('entry-content').placeholder=type==='question_response'?'Escribe tu respuesta...':'Cuéntale al futuro cómo es estar aquí, ahora...'}
 document.querySelectorAll('.type-tab').forEach(b=>b.addEventListener('click',()=>setType(b.dataset.type)));
 document.querySelectorAll('input[name=identity]').forEach(b=>b.addEventListener('change',()=> $('pseudonym-fields').classList.toggle('hidden',document.querySelector('input[name=identity]:checked').value!=='pseudonym')));
