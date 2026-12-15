@@ -9,7 +9,7 @@ function showView(name){const target=$('view-'+name);if(!target)return;document.
 function openMenu(){$('drawer').classList.add('open');$('drawer-backdrop').classList.add('open');$('drawer').setAttribute('aria-hidden','false')}
 function closeMenu(){$('drawer').classList.remove('open');$('drawer-backdrop').classList.remove('open');$('drawer').setAttribute('aria-hidden','true')}
 document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
-$('start-contribution').onclick=()=>showView('contribute');
+document.querySelectorAll('[data-back-home]').forEach(b=>b.addEventListener('click',()=>showView('home')));
 $('menu-open').onclick=$('menu-bottom').onclick=openMenu;$('menu-close').onclick=$('drawer-backdrop').onclick=closeMenu;
 $('start-contribution').onclick=()=>showView('contribute');
 $('inspect-capsule').onclick=()=>{const c=$('capsule-object');c.classList.remove('inspecting');void c.offsetWidth;c.classList.add('inspecting');setTimeout(()=>c.classList.remove('inspecting'),2900)};
