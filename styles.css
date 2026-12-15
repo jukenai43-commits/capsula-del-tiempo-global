@@ -117,6 +117,7 @@ nav.tabs .plus svg{stroke:var(--tinta);stroke-width:2.2}
 /* Integración funcional: conserva íntegra la escena y el lenguaje visual del archivo original */
 .view{display:none}
 .escena.view.active{display:flex}
+.inner-view.active{display:block}
 .inner-view{position:fixed;inset:0;z-index:30;overflow:auto;background:var(--hueso);padding:calc(env(safe-area-inset-top,0px) + 28px) 22px calc(env(safe-area-inset-bottom,0px) + 112px);animation:sube .55s cubic-bezier(.2,.8,.2,1) both}
 .view-heading{max-width:760px;margin:12px auto 28px}
 .view-heading .micro-label,.micro-label{font:700 .65rem "Space Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--gris)}
